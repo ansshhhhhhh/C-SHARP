@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\date.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\date.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45709C98-1059-4B34-8BEF-EC777533F5B6}|HRMS\\HRMS.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45709C98-1059-4B34-8BEF-EC777533F5B6}|HRMS\\HRMS.csproj|solutionrelative:hrms\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\wageemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\wageemp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\supervisior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\supervisior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\person.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\managers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|c:\\users\\hp\\desktop\\pg-dac\\mydump\\ms.net\\practice\\mahesh sir\\assignments\\assignment3\\assignment3\\employeelib\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90C44C71-B379-4944-BE25-F9BA98402D4C}|EmployeeLib\\EmployeeLib.csproj|solutionrelative:employeelib\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WageEmp.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\WageEmp.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\WageEmp.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\WageEmp.cs",
+              "RelativeToolTip": "EmployeeLib\\WageEmp.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:59:15.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Supervisior.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Supervisior.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\Supervisior.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Supervisior.cs",
+              "RelativeToolTip": "EmployeeLib\\Supervisior.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:58:49.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Managers.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Managers.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\Managers.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Managers.cs",
+              "RelativeToolTip": "EmployeeLib\\Managers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:58:20.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Employee.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\Employee.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Employee.cs",
+              "RelativeToolTip": "EmployeeLib\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:57:54.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Person.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Person.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\Person.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Person.cs",
+              "RelativeToolTip": "EmployeeLib\\Person.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:57:24.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Date.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Date.cs",
+              "RelativeDocumentMoniker": "EmployeeLib\\Date.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\EmployeeLib\\Date.cs",
+              "RelativeToolTip": "EmployeeLib\\Date.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA3wBQAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T18:56:48.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\HRMS\\Program.cs",
+              "RelativeDocumentMoniker": "HRMS\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\PG-DAC\\MyDump\\MS.NET\\Practice\\Mahesh Sir\\Assignments\\Assignment3\\Assignment3\\HRMS\\Program.cs",
+              "RelativeToolTip": "HRMS\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-30T19:00:34.898Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

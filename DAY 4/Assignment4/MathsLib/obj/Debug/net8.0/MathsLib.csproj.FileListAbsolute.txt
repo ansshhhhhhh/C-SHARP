@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.deps.json
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\bin\Debug\net8.0\MathsLib.pdb
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.AssemblyInfo.cs
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\refint\MathsLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\MathsLib.pdb
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment4\Assignment4\MathsLib\obj\Debug\net8.0\ref\MathsLib.dll

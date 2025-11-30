@@ -1,0 +1,11 @@
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\bin\Debug\net8.0\EmployeeLib.deps.json
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\bin\Debug\net8.0\EmployeeLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\bin\Debug\net8.0\EmployeeLib.pdb
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.AssemblyInfoInputs.cache
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.AssemblyInfo.cs
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.csproj.CoreCompileInputs.cache
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\refint\EmployeeLib.dll
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\EmployeeLib.pdb
+C:\Users\hp\Desktop\PG-DAC\MyDump\MS.NET\Practice\Mahesh Sir\Assignments\Assignment3\Assignment3\EmployeeLib\obj\Debug\net8.0\ref\EmployeeLib.dll
